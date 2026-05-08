@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Multipage_elerning_platform_backend.props" />
+</Project>

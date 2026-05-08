@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Multipage_elerning_platform_backend", "Multipage_elerning_platform_backend.csproj", "{60AF83BB-6E98-C72C-E77F-337F6A39FED7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60AF83BB-6E98-C72C-E77F-337F6A39FED7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60AF83BB-6E98-C72C-E77F-337F6A39FED7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60AF83BB-6E98-C72C-E77F-337F6A39FED7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60AF83BB-6E98-C72C-E77F-337F6A39FED7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54720E39-7E4F-4ACB-9ACD-BD9D835541F0}
+	EndGlobalSection
+EndGlobal
